@@ -1,0 +1,11 @@
+{
+  "primary_color": "stone",
+  "secondary_color": "amber",
+  "hero_gradient": "from-stone-800 via-stone-900 to-stone-950",
+  "contact_gradient": "from-amber-700 via-stone-800 to-stone-900",
+  "font_heading": "system-ui",
+  "font_body": "system-ui",
+  "font_google_import": "",
+  "brand_personality": "חם, אמין, מקצועי — חנות משפחתית שמשדרת טבעיות וחיוך אל הגדולה",
+  "logo_emoji": "ShowerHead"
+}
